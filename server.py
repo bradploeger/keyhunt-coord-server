@@ -737,7 +737,8 @@ class Coordinator:
         page += window_table
         page += f"<table><thead><tr><th>Node</th><th>GPU</th><th>Leased</th><th>Expired</th>"
         page += f"<th>Completed</th><th>Avg Block Time</th><th>Avg Rate</th><th>Total Time</th><th>Share of Work</th>"
-        page += f"</tr></thead><tbody>{table_rows}</tbody></table></body></html>"
+        page += f"</tr></thead><tbody>{table_rows}</tbody></table>"
+        page += '<p style="margin-top:16px;color:#888">Built by Brad Ploeger &middot; <a href="https://bradploeger.com/manifesto/">Read my manifesto</a></p></body></html>'
 
         return page.encode()
 
