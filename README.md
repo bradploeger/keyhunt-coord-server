@@ -251,6 +251,10 @@ python3 test_bootstrap.py
   explaining why they failed — so a misbehaving node is visible, not silently
   dropped.
 
+## Manifesto
+
+I build every project by the principles in my personal manifesto on privacy, freedom, transparency and authenticity. I publish this code in the open so anyone can read, check and build on it, and the stats page links to the manifesto. Read the full text in [MANIFESTO.md](MANIFESTO.md) or at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
+
 ## License
 
 MIT — see `LICENSE`.
